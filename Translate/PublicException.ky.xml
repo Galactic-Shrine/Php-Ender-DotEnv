@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Айлана-чөйрөнү коргоо файлын талдоо мүмкүн эмес болчу.</text>
+  <text key="ender.dotenv.assignment_invalid">&quot;Анын айтымында, &quot;&quot;Кереметтүү&quot;&quot; деп аталган бул иш-чаралар {line} линиясында жүргүзүлөт.&quot;</text>
+  <text key="ender.dotenv.quoted_value_invalid">&quot;Анын айтымында, &quot;&quot;Компаниянын&quot;&quot; айлана-чөйрөнү коргоо боюнча баасы {line} сапында көрсөтүлгөн.&quot;</text>
+  <text key="ender.dotenv.read_failed">Айлана-чөйрөнү коргоо файлын окууга болбойт.</text>
+  <text key="ender.dotenv.variable_name_invalid">Айлана-чөйрөнүн өзгөрүлмө аталышы жараксыз.</text>
+  <text key="ender.dotenv.environment_name_invalid">Айлана-чөйрөнүн аталышы жараксыз.</text>
+</translations>

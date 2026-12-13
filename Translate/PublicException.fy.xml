@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">De miljearchfâlde waard no parsearre.</text>
+  <text key="ender.dotenv.assignment_invalid">Invalid miljeanalyse op line {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid cited ekologyske waard op line {line}.</text>
+  <text key="ender.dotenv.read_failed">De miljearchifje is noch ûnbekend.</text>
+  <text key="ender.dotenv.variable_name_invalid">De namme fan &#x27;e milje-variabel is in feroar.</text>
+  <text key="ender.dotenv.environment_name_invalid">De namme foar de milje is ynleefd.</text>
+</translations>

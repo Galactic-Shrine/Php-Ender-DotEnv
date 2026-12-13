@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Miljøfilen kunne ikke tolkes."
+ender.dotenv.assignment_invalid: "Ugyldig miljøtildeling på linje {line}."
+ender.dotenv.quoted_value_invalid: "Ugyldig sitert miljøverdi på linje {line}."
+ender.dotenv.read_failed: "Miljøfilen kan ikke leses."
+ender.dotenv.variable_name_invalid: "Et miljøvariabelt navn er ugyldig."
+ender.dotenv.environment_name_invalid: "Miljønavnet er ugyldig."

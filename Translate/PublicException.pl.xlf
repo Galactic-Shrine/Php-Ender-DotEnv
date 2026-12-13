@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pl" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>Plik środowiskowy nie mógł być przesłuchany.</target></trans-unit>
+      <trans-unit id="ender.dotenv.assignment_invalid" xml:space="preserve"><source>Invalid environment assignment on line {line}.</source><target>Nieprawidłowe przypisanie środowiska na linii {line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.quoted_value_invalid" xml:space="preserve"><source>Invalid quoted environment value on line {line}.</source><target>Nieprawidłowa wartość środowiska notowanego na linii {line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>Plik środowiskowy nie może być odczytywany.</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>Nazwa zmiennej środowiskowej jest nieprawidłowa.</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>Nazwa środowiska jest niepoprawna.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

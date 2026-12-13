@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Die omgewingsbestand kan nie gepars word nie."
+ender.dotenv.assignment_invalid: "Invalid omgewingsverdeling op die lijn {line}."
+ender.dotenv.quoted_value_invalid: "Invalid getiterde omgewingswaarde op die lijn {line}."
+ender.dotenv.read_failed: "Die omgewingsbestand kan nie lees nie."
+ender.dotenv.variable_name_invalid: "'N omgewingsvariabele naam is vals."
+ender.dotenv.environment_name_invalid: "Die naam van die omgewing is ongeldig."

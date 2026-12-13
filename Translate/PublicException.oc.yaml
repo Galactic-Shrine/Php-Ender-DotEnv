@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Lo fil de l'entorn pòt pas èsser parsés."
+ender.dotenv.assignment_invalid: "L'assignament de l'entorn invalida en linha {line}."
+ender.dotenv.quoted_value_invalid: "Valor de l'entorn quotat invalid en linha {line}."
+ender.dotenv.read_failed: "Lo document de l'entorn es pas legit."
+ender.dotenv.variable_name_invalid: "Un nom variable de l'entorn es invalid."
+ender.dotenv.environment_name_invalid: "Lo nom de l'entorn es inexistent."

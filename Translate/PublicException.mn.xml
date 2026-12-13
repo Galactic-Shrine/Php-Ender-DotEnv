@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Экологийн файл нь харах болно.</text>
+  <text key="ender.dotenv.assignment_invalid">Хязгааргүй загварын орчим {line} дээр.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Хязгаарлагдмал загвар үнэ {line} дээр.</text>
+  <text key="ender.dotenv.read_failed">Эдүүлбэр файлууд ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч.</text>
+  <text key="ender.dotenv.variable_name_invalid">Эдүүлбэр нь өөрчилжгүй нэр нь хялбар юм.</text>
+  <text key="ender.dotenv.environment_name_invalid">Эдүүлбэр нь нэртэй юм.</text>
+</translations>

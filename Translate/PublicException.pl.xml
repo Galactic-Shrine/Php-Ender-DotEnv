@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Plik środowiskowy nie mógł być przesłuchany.</text>
+  <text key="ender.dotenv.assignment_invalid">Nieprawidłowe przypisanie środowiska na linii {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Nieprawidłowa wartość środowiska notowanego na linii {line}.</text>
+  <text key="ender.dotenv.read_failed">Plik środowiskowy nie może być odczytywany.</text>
+  <text key="ender.dotenv.variable_name_invalid">Nazwa zmiennej środowiskowej jest nieprawidłowa.</text>
+  <text key="ender.dotenv.environment_name_invalid">Nazwa środowiska jest niepoprawna.</text>
+</translations>

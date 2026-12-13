@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Laporan lingkungan teu bisa diparsés.",
+  "ender.dotenv.assignment_invalid": "Ngeunaan anu dimaksud nyaéta: {line}.",
+  "ender.dotenv.quoted_value_invalid": "Nilai lingkungan anu dilakukeun dina garis {line}.",
+  "ender.dotenv.read_failed": "Laporan lingkungan teu bisa dibaca.",
+  "ender.dotenv.variable_name_invalid": "Nombor variable lingkungan anu sahingga.",
+  "ender.dotenv.environment_name_invalid": "Nombongan lingkungan ieu teu sah."
+}

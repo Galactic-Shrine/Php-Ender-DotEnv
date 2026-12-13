@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">환경 파일은 파싱 할 수 없습니다.</text>
+  <text key="ender.dotenv.assignment_invalid">{line}행의 환경 변수 할당이 잘못되었습니다.</text>
+  <text key="ender.dotenv.quoted_value_invalid">{line}행의 따옴표로 묶인 환경 변수 값이 잘못되었습니다.</text>
+  <text key="ender.dotenv.read_failed">환경 파일은 읽을 수 없습니다.</text>
+  <text key="ender.dotenv.variable_name_invalid">환경 변수 이름은 무효합니다.</text>
+  <text key="ender.dotenv.environment_name_invalid">환경 이름은 유효하지 않습니다.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="lg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>Ekolo-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>Ekolo-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>Umma-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>Nyoya Nyoya Nyoya Nyoya</target></trans-unit>
+    </body>
+  </file>
+</xliff>

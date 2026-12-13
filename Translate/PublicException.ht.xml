@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Li nan dosye an environnèl pa ka parse.</text>
+  <text key="ender.dotenv.assignment_invalid">Enviryon invalid nan linyon {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid ki te kouvri yon valè environnèl nan linj la {line}.</text>
+  <text key="ender.dotenv.read_failed">Pwodwi nan dosye an environnèl se pa lekti.</text>
+  <text key="ender.dotenv.variable_name_invalid">Yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn.</text>
+  <text key="ender.dotenv.environment_name_invalid">Nòm nan enviryo se inilè.</text>
+</translations>

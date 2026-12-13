@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Níorbh fhéidir an comhad comhshaoil a pharsáil.</text>
+  <text key="ender.dotenv.assignment_invalid">Sannadh comhshaoil luachmhar ar líne {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Luach timpeallachta luaite luachmhar ar líne {line}.</text>
+  <text key="ender.dotenv.read_failed">Ní féidir an comhad comhshaoil a léamh.</text>
+  <text key="ender.dotenv.variable_name_invalid">Tá ainm athróg timpeallachta neamhbhailí.</text>
+  <text key="ender.dotenv.environment_name_invalid">Tá an t-ainm comhshaoil neamhbhailí.</text>
+</translations>

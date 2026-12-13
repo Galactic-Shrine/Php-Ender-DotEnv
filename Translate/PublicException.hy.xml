@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Աշխատանքային ֆիլմը չպետք է մաքրվի.</text>
+  <text key="ender.dotenv.assignment_invalid">Հեղինակ՝ Հեղինակ՝ Հեղինակ՝ Հեղինակ՝ Հեղինակ՝ {line}</text>
+  <text key="ender.dotenv.quoted_value_invalid">Ներկայացված ներքին արժեքը {line}- ում։</text>
+  <text key="ender.dotenv.read_failed">Աշխատանքային ֆիլմը չի կարելի կարդալ։</text>
+  <text key="ender.dotenv.variable_name_invalid">Աշխատանքային փոխարինող անունը անպայման է.</text>
+  <text key="ender.dotenv.environment_name_invalid">Աշխատանքային անունը անպայման է.</text>
+</translations>

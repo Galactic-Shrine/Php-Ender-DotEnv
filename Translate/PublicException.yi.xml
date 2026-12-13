@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">די סוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ</text>
+  <text key="ender.dotenv.assignment_invalid">סאַבאַטיע סאַבאַטיע סאַבאַטיע סאַבאַטיע סאַבאַטיע סאַבאַטיע {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">איןוואליד קייטע סוואַווער אין לין {line}.</text>
+  <text key="ender.dotenv.read_failed">די סוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ.</text>
+  <text key="ender.dotenv.variable_name_invalid">די שמן סוואַבלע איז אַ פאַקלייט.</text>
+  <text key="ender.dotenv.environment_name_invalid">דער שמו סביבתי אין פוגע.</text>
+</translations>

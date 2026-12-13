@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="cy" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>Ymchwiliad ar gyfer y filiau yn cael eu parsedd.</target></trans-unit>
+      <trans-unit id="ender.dotenv.assignment_invalid" xml:space="preserve"><source>Invalid environment assignment on line {line}.</source><target>Ymchwiliad yn cael ei wneud yn y llinion {line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>Mae&#x27;r ffeil ar gyfer y byd yn cael ei leedu.</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>Mae&#x27;r nom amgylchedd amgylchedd yn cael ei ddefnyddio.</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>Mae&#x27;r nom ar gyfer y byd yn defnyddiol.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

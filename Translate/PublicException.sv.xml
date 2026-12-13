@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Miljöfilen kunde inte parsed.</text>
+  <text key="ender.dotenv.assignment_invalid">Ogiltig miljöuppdrag på linje {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Ogiltigt citerat miljövärde på linje {line}.</text>
+  <text key="ender.dotenv.read_failed">Miljöfilen kan inte läsas.</text>
+  <text key="ender.dotenv.variable_name_invalid">Ett miljövariabelt namn är ogiltigt.</text>
+  <text key="ender.dotenv.environment_name_invalid">Miljönamnet är ogiltigt.</text>
+</translations>

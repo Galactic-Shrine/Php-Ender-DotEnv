@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">ফাইল পার্স করতে ব্যর্থ।</text>
+  <text key="ender.dotenv.assignment_invalid">লাইন {line}-এর অস্বীকার পরিবেশ নির্দেশনা।</text>
+  <text key="ender.dotenv.quoted_value_invalid">লাইন {line}-এর অসম্ভব পরিবেশগত মূল্য।</text>
+  <text key="ender.dotenv.read_failed">পরিবেশ ফাইল পড়া যাচ্ছে না।</text>
+  <text key="ender.dotenv.variable_name_invalid">এনভায়রনমেন্ট ভেরিয়েবলের নাম বৈধ নয় ।</text>
+  <text key="ender.dotenv.environment_name_invalid">পরিবেশের নাম বৈধ নয়।</text>
+</translations>

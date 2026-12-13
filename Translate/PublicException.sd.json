@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "بيئتي فائل کي ڪو به استعمال نه ڪيو وڃي.",
+  "ender.dotenv.assignment_invalid": "معذور بيئڻيءَ جي ترتیب خط {line} تي آهي.",
+  "ender.dotenv.quoted_value_invalid": "معذور ۽ معذور بيئڻ جي قيمت تي خط {line} آهي.",
+  "ender.dotenv.read_failed": "بيئي فائل پڙهي نه ٿو ڪري.",
+  "ender.dotenv.variable_name_invalid": "هڪ بيئي نام معذور آهي.",
+  "ender.dotenv.environment_name_invalid": "بيئي نام ڪو به نام نه آهي."
+}

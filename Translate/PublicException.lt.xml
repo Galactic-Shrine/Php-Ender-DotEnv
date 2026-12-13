@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Nepavyko perskaityti aplinkos failo.</text>
+  <text key="ender.dotenv.assignment_invalid">Line {line} netinkamas aplinkos priskyrimas.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Klaidinga cituojama aplinkos vertė eilutėje {line}.</text>
+  <text key="ender.dotenv.read_failed">Aplinkos failas negali būti skaitomas.</text>
+  <text key="ender.dotenv.variable_name_invalid">Aplinkos kintamasis pavadinimas yra netinkamas.</text>
+  <text key="ender.dotenv.environment_name_invalid">Aplinkos pavadinimas neteisingas.</text>
+</translations>

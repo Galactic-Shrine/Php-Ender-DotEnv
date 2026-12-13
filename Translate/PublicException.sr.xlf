@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sr" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>Еколошки датотеке се не могу прилагодити.</target></trans-unit>
+      <trans-unit id="ender.dotenv.assignment_invalid" xml:space="preserve"><source>Invalid environment assignment on line {line}.</source><target>Инвалидна еколошка асистенција на линији {line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.quoted_value_invalid" xml:space="preserve"><source>Invalid quoted environment value on line {line}.</source><target>Неважећа цитирана еколошка вредност на линији {line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>Еколошки документ се не може прочитати.</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>Променљиво име за животну средину је немогуће.</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>Еколошко име је неважеће.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

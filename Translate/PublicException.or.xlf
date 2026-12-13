@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="or" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ.</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>ଆଶ୍ଚର୍ଯ୍ୟର ଆଶ୍ଚର୍ଯ୍ୟର ଆଶ୍ଚର୍ଯ୍ୟର ଆଶ୍ଚର୍ଯ୍ୟ !</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>ସତରେ ପଢନ୍ତୁ । ସତରେ ପଢନ୍ତୁ ।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">I-environmental file ayikwazi ku-parsed.</text>
+  <text key="ender.dotenv.assignment_invalid">I-Invalid Environment Assignment on line {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">I-Invalid i-Environmental value on line {line}.</text>
+  <text key="ender.dotenv.read_failed">I-file ye-environment isikhwama.</text>
+  <text key="ender.dotenv.variable_name_invalid">I-environmental variable isikhumba.</text>
+  <text key="ender.dotenv.environment_name_invalid">I-Name ye-Environment is isikhwama.</text>
+</translations>

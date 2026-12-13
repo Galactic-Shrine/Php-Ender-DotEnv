@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Soubor prostředí nemohl být rozebrán."
+ender.dotenv.assignment_invalid: "Neplatné zadání prostředí na lince{line}."
+ender.dotenv.quoted_value_invalid: "Neplatná citovaná hodnota prostředí na řádku{line}."
+ender.dotenv.read_failed: "Soubor prostředí nelze přečíst."
+ender.dotenv.variable_name_invalid: "Název proměnné prostředí je neplatný."
+ender.dotenv.environment_name_invalid: "Název prostředí je neplatný."

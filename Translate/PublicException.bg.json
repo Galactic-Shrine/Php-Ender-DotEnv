@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Файлът за околната среда не може да бъде анализиран.",
+  "ender.dotenv.assignment_invalid": "Невалидна задача за околната среда на линия {line}.",
+  "ender.dotenv.quoted_value_invalid": "Невалидна обявена стойност за околната среда на линия {line}.",
+  "ender.dotenv.read_failed": "Файлът за околната среда не може да бъде прочетен.",
+  "ender.dotenv.variable_name_invalid": "Името на променливата за околната среда е невалидно.",
+  "ender.dotenv.environment_name_invalid": "Името на околната среда е невалидно."
+}

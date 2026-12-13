@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "File lingkungan bisa ora bisa dipersed.",
+  "ender.dotenv.assignment_invalid": "Panggilan Lingkungan Invalid ing garis {line}.",
+  "ender.dotenv.quoted_value_invalid": "Invalid nilai lingkungan kutipan ing garis {line}.",
+  "ender.dotenv.read_failed": "File lingkungan iku ora bisa dibaca.",
+  "ender.dotenv.variable_name_invalid": "Nama lingkungan variabel iku tidak sah.",
+  "ender.dotenv.environment_name_invalid": "Nama lingkungan iku tidak sah."
+}

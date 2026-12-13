@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික"
+ender.dotenv.assignment_invalid: "අසාධාරණ අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන් {line}"
+ender.dotenv.quoted_value_invalid: "අසාර්ථක ස්වභාවික අගය ලැයිස්තුව {line}."
+ender.dotenv.read_failed: "පරිසරය දත්ත කියවන්න බැහැ."
+ender.dotenv.variable_name_invalid: "මෘදුකාංග වෙනස්ම නම අසාර්ථකයි."
+ender.dotenv.environment_name_invalid: "මෘදුකාංග නම අසාර්ථකයි."

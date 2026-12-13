@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "די סוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ",
+  "ender.dotenv.assignment_invalid": "סאַבאַטיע סאַבאַטיע סאַבאַטיע סאַבאַטיע סאַבאַטיע סאַבאַטיע {line}.",
+  "ender.dotenv.quoted_value_invalid": "איןוואליד קייטע סוואַווער אין לין {line}.",
+  "ender.dotenv.read_failed": "די סוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ.",
+  "ender.dotenv.variable_name_invalid": "די שמן סוואַבלע איז אַ פאַקלייט.",
+  "ender.dotenv.environment_name_invalid": "דער שמו סביבתי אין פוגע."
+}

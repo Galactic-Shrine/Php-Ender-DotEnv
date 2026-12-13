@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "The environment file could not be parsed.",
+  "ender.dotenv.assignment_invalid": "Invalid environment assignment on line {line}.",
+  "ender.dotenv.quoted_value_invalid": "Invalid quoted environment value on line {line}.",
+  "ender.dotenv.read_failed": "The environment file cannot be read.",
+  "ender.dotenv.variable_name_invalid": "An environment variable name is invalid.",
+  "ender.dotenv.environment_name_invalid": "The environment name is invalid."
+}

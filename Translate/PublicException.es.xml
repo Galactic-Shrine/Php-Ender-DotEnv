@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">El archivo del medio ambiente no puede ser analizado.</text>
+  <text key="ender.dotenv.assignment_invalid">Asignación de entorno no válida en la línea {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valor de entorno entre comillas no válido en la línea {line}.</text>
+  <text key="ender.dotenv.read_failed">El archivo ambiental no se puede leer.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nombre variable de entorno es inválido.</text>
+  <text key="ender.dotenv.environment_name_invalid">El nombre del entorno es inválido.</text>
+</translations>

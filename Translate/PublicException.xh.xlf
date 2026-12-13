@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="xh" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>I-file ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment.</target></trans-unit>
+      <trans-unit id="ender.dotenv.assignment_invalid" xml:space="preserve"><source>Invalid environment assignment on line {line}.</source><target>I-Invalid Environment assignment kwi-Line {line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.quoted_value_invalid" xml:space="preserve"><source>Invalid quoted environment value on line {line}.</source><target>I-Invalid i-Environmental value kwi-line {line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>I-file ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment ye-environment.</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>I-environmental variable is isikhwama.</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>I-Name ye-Environment ye-Name ye-Environment ye-Name ye-Environment ye-Name ye-Name ye-Environment ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

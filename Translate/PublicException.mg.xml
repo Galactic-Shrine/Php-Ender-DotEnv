@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Ny rakitra momba ny tontolo iainana dia tsy azo antoka.</text>
+  <text key="ender.dotenv.assignment_invalid">Ny fiantraikany amin&#x27;ny tontolo iainana tsy manan-danja amin&#x27;ny lafiny {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Ny valin&#x27;ny tontolo iainana voafetra dia voafetra amin&#x27;ny lafiny {line}.</text>
+  <text key="ender.dotenv.read_failed">Tsy azo jerena ny rakitra momba ny tontolo iainana.</text>
+  <text key="ender.dotenv.variable_name_invalid">Ny anaran&#x27;ny tontolo iainana mitovy dia tsy azo atao.</text>
+  <text key="ender.dotenv.environment_name_invalid">Ny anaran&#x27;ny tontolo iainana dia tsy misy.</text>
+</translations>

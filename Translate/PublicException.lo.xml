@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">ສະພາບອາກາດອາກາດອາກາດອາກາດອາກາດອາກາດອາກາດອາກາດອາກາດ</text>
+  <text key="ender.dotenv.assignment_invalid">ສະຫນັບສະຫນູນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນ {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">ອັດຕະໂນມັດອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນ {line}.</text>
+  <text key="ender.dotenv.read_failed">ການຄົ້ນຄວ້າການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ</text>
+  <text key="ender.dotenv.variable_name_invalid">ລະຫັດການປ່ຽນແປງການປ່ຽນແປງການປ່ຽນແປງການປ່ຽນແປງການປ່ຽນແປງ.</text>
+  <text key="ender.dotenv.environment_name_invalid">ອັດຕະໂນມັດອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນອຸປະກອນ</text>
+</translations>

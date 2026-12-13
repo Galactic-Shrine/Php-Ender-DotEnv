@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Ny rakitra momba ny tontolo iainana dia tsy azo antoka.",
+  "ender.dotenv.assignment_invalid": "Ny fiantraikany amin'ny tontolo iainana tsy manan-danja amin'ny lafiny {line}.",
+  "ender.dotenv.quoted_value_invalid": "Ny valin'ny tontolo iainana voafetra dia voafetra amin'ny lafiny {line}.",
+  "ender.dotenv.read_failed": "Tsy azo jerena ny rakitra momba ny tontolo iainana.",
+  "ender.dotenv.variable_name_invalid": "Ny anaran'ny tontolo iainana mitovy dia tsy azo atao.",
+  "ender.dotenv.environment_name_invalid": "Ny anaran'ny tontolo iainana dia tsy misy."
+}

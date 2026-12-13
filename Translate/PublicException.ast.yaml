@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "El archivu ambiental nun podía ser parsáu."
+ender.dotenv.assignment_invalid: "Envaloráu mediu asignáu en llinia {line}."
+ender.dotenv.quoted_value_invalid: "El valor medioambiental qu'incluyía en llinia {line}."
+ender.dotenv.read_failed: "El archivu ambiental nun se puede leer."
+ender.dotenv.variable_name_invalid: "Un nome variable del mediu ye invalida."
+ender.dotenv.environment_name_invalid: "El nome ambiental ye invalida."

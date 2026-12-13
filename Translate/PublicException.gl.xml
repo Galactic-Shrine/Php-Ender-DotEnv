@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Non se pode borrar o arquivo ambiental.</text>
+  <text key="ender.dotenv.assignment_invalid">Asignación ambiental non válida na liña {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valor engadido do medio ambiente na liña {line}.</text>
+  <text key="ender.dotenv.read_failed">Non se pode ler o arquivo ambiental.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nome de variable ambiental non é válido.</text>
+  <text key="ender.dotenv.environment_name_invalid">O nome do medio ambiente é inválido.</text>
+</translations>

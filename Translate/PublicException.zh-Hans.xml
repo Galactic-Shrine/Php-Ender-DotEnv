@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">无法解析环境文件。</text>
+  <text key="ender.dotenv.assignment_invalid">第 {line} 行的环境变量赋值无效。</text>
+  <text key="ender.dotenv.quoted_value_invalid">第 {line} 行引号内的环境变量值无效。</text>
+  <text key="ender.dotenv.read_failed">无法读取环境文件。</text>
+  <text key="ender.dotenv.variable_name_invalid">环境变量名称无效。</text>
+  <text key="ender.dotenv.environment_name_invalid">环境名称无效。</text>
+</translations>

@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "File i mjedisit nuk mund të analizohet."
+ender.dotenv.assignment_invalid: "Emër i pavlefshëm mjedisi në linjën {line}."
+ender.dotenv.quoted_value_invalid: "Vlerë e pavlefshme mjedisore e cituar në rreshtin {line}."
+ender.dotenv.read_failed: "File i mjedisit nuk mund të lexohet."
+ender.dotenv.variable_name_invalid: "Emri i ndryshueshëm i mjedisit është i pavlefshëm."
+ender.dotenv.environment_name_invalid: "Emri i mjedisit është i pavlefshëm."

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="cs" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>Soubor prostředí nemohl být rozebrán.</target></trans-unit>
+      <trans-unit id="ender.dotenv.assignment_invalid" xml:space="preserve"><source>Invalid environment assignment on line {line}.</source><target>Neplatné zadání prostředí na lince{line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.quoted_value_invalid" xml:space="preserve"><source>Invalid quoted environment value on line {line}.</source><target>Neplatná citovaná hodnota prostředí na řádku{line}.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>Soubor prostředí nelze přečíst.</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>Název proměnné prostředí je neplatný.</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>Název prostředí je neplatný.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

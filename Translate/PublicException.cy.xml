@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Ymchwiliad ar gyfer y filiau yn cael eu parsedd.</text>
+  <text key="ender.dotenv.assignment_invalid">Ymchwiliad yn cael ei wneud yn y llinion {line}.</text>
+  <text key="ender.dotenv.read_failed">Mae&#x27;r ffeil ar gyfer y byd yn cael ei leedu.</text>
+  <text key="ender.dotenv.variable_name_invalid">Mae&#x27;r nom amgylchedd amgylchedd yn cael ei ddefnyddio.</text>
+  <text key="ender.dotenv.environment_name_invalid">Mae&#x27;r nom ar gyfer y byd yn defnyddiol.</text>
+</translations>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</target></trans-unit>
+      <trans-unit id="ender.dotenv.assignment_invalid" xml:space="preserve"><source>Invalid environment assignment on line {line}.</source><target>ಸುತ್ತಮುತ್ತಲಿನ ಆಹಾರ ಸೇವೆಯನ್ನು {line} ರಿಂದ ವಿಸ್ತರಿಸಲಾಗಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>‘Environmental Variable Name’ ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>‘ಆಹಾರ’ ಎಂದಿನಂತೆ ‘ಆಹಾರ’ ಎಂದಿನಂತೆ ‘ಆಹಾರ’ ಎಂದಿನಂತೆ ಕಾಣುತ್ತದೆ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

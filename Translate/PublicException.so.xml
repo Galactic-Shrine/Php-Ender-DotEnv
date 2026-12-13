@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Haku soo xiriir ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah.</text>
+  <text key="ender.dotenv.read_failed">Haku soo xiriir ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah ee ah.</text>
+  <text key="ender.dotenv.variable_name_invalid">Marka ah oo ah oo ah oo ah oo ah oo ah oo ah oo ah oo ah oo ah oo ah.</text>
+  <text key="ender.dotenv.environment_name_invalid">Marka ah ee ah oo ay inaalay.</text>
+</translations>

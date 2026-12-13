@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ff" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako.</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>Environmental variable is invalid. – Do-do-do-do-do-do-do-do-do-do-do-do-do-do.</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi</target></trans-unit>
+    </body>
+  </file>
+</xliff>

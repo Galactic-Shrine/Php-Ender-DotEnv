@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "د محیط زیست فایله کولای شي د پارسنه نه شي.",
+  "ender.dotenv.assignment_invalid": "د نښلې د محیط د اعطای په خط {line} کې.",
+  "ender.dotenv.quoted_value_invalid": "د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ {line}.",
+  "ender.dotenv.read_failed": "د محیط زیست د فایله راغول نه وي.",
+  "ender.dotenv.variable_name_invalid": "د بيئولو متغیر نام نلري.",
+  "ender.dotenv.environment_name_invalid": "د محیط زیست د نام نام نښل کیږي."
+}

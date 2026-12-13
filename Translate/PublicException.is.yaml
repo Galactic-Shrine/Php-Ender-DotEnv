@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Umhverfismyndin gæti ekki verið skammt."
+ender.dotenv.assignment_invalid: "Sjálfsögulegt umhverfismál á línu {line}."
+ender.dotenv.quoted_value_invalid: "Óþekkt umhverfismerki á línu {line}."
+ender.dotenv.read_failed: "Umhverfismyndin er ekki hægt að lesa."
+ender.dotenv.variable_name_invalid: "Umhverfisvariandi nafn er óþekkt."
+ender.dotenv.environment_name_invalid: "Nimi umhverfisins er óþægilegt."

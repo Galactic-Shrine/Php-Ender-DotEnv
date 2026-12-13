@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Soubor prostředí nemohl být rozebrán.</text>
+  <text key="ender.dotenv.assignment_invalid">Neplatné zadání prostředí na lince{line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Neplatná citovaná hodnota prostředí na řádku{line}.</text>
+  <text key="ender.dotenv.read_failed">Soubor prostředí nelze přečíst.</text>
+  <text key="ender.dotenv.variable_name_invalid">Název proměnné prostředí je neplatný.</text>
+  <text key="ender.dotenv.environment_name_invalid">Název prostředí je neplatný.</text>
+</translations>

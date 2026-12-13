@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">د محیط زیست فایله کولای شي د پارسنه نه شي.</text>
+  <text key="ender.dotenv.assignment_invalid">د نښلې د محیط د اعطای په خط {line} کې.</text>
+  <text key="ender.dotenv.quoted_value_invalid">د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ د نښلۍ {line}.</text>
+  <text key="ender.dotenv.read_failed">د محیط زیست د فایله راغول نه وي.</text>
+  <text key="ender.dotenv.variable_name_invalid">د بيئولو متغیر نام نلري.</text>
+  <text key="ender.dotenv.environment_name_invalid">د محیط زیست د نام نام نښل کیږي.</text>
+</translations>

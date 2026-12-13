@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "No s' ha pogut analitzar el fitxer d' entorn."
+ender.dotenv.assignment_invalid: "Assignació d'entorn no vàlida a la línia {line}."
+ender.dotenv.quoted_value_invalid: "Valor d' entorn citat no vàlid a la línia {line}."
+ender.dotenv.read_failed: "El fitxer d' entorn no es pot llegir."
+ender.dotenv.variable_name_invalid: "Un nom de variable d' entorn no és vàlid."
+ender.dotenv.environment_name_invalid: "El nom de l' entorn no és vàlid."

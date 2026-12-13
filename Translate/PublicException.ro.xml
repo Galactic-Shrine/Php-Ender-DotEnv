@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Dosarul de mediu nu a putut fi parsat.</text>
+  <text key="ender.dotenv.assignment_invalid">Atribuire de mediu nevalidă pe linia {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valoarea nevalidă a mediului pe linia {line}.</text>
+  <text key="ender.dotenv.read_failed">Dosarul de mediu nu poate fi citit.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nume variabil de mediu este invalid.</text>
+  <text key="ender.dotenv.environment_name_invalid">Numele de mediu este invalid.</text>
+</translations>

@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Miljøfilen kunne ikke fortolkes.",
+  "ender.dotenv.assignment_invalid": "Ugyldig miljøopgave på linje {line}.",
+  "ender.dotenv.quoted_value_invalid": "Ugyldig citeret miljøværdi på linje {line}.",
+  "ender.dotenv.read_failed": "Miljøfilen kan ikke læses.",
+  "ender.dotenv.variable_name_invalid": "Et miljøvariabel navn er ugyldigt.",
+  "ender.dotenv.environment_name_invalid": "Miljønavnet er ugyldigt."
+}

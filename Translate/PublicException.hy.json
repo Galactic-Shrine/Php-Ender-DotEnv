@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Աշխատանքային ֆիլմը չպետք է մաքրվի.",
+  "ender.dotenv.assignment_invalid": "Հեղինակ՝ Հեղինակ՝ Հեղինակ՝ Հեղինակ՝ Հեղինակ՝ {line}",
+  "ender.dotenv.quoted_value_invalid": "Ներկայացված ներքին արժեքը {line}- ում։",
+  "ender.dotenv.read_failed": "Աշխատանքային ֆիլմը չի կարելի կարդալ։",
+  "ender.dotenv.variable_name_invalid": "Աշխատանքային փոխարինող անունը անպայման է.",
+  "ender.dotenv.environment_name_invalid": "Աշխատանքային անունը անպայման է."
+}

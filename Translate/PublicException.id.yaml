@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Berkas lingkungan tidak dapat diurai."
+ender.dotenv.assignment_invalid: "Penugasan lingkungan tidak valid pada baris {line}."
+ender.dotenv.quoted_value_invalid: "Nilai lingkungan tidak valid pada baris {line}."
+ender.dotenv.read_failed: "Berkas lingkungan tidak dapat dibaca."
+ender.dotenv.variable_name_invalid: "Nama variabel lingkungan tidak valid."
+ender.dotenv.environment_name_invalid: "Nama lingkungan tidak valid."

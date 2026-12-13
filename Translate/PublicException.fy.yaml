@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "De miljearchfâlde waard no parsearre."
+ender.dotenv.assignment_invalid: "Invalid miljeanalyse op line {line}."
+ender.dotenv.quoted_value_invalid: "Invalid cited ekologyske waard op line {line}."
+ender.dotenv.read_failed: "De miljearchifje is noch ûnbekend."
+ender.dotenv.variable_name_invalid: "De namme fan 'e milje-variabel is in feroar."
+ender.dotenv.environment_name_invalid: "De namme foar de milje is ynleefd."

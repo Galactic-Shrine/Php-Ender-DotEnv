@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="my" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.dotenv.split_failed" xml:space="preserve"><source>The environment file could not be parsed.</source><target>အဆိုပါ Environmental File ကို ပေးသွင်းနိုင်မဟုတ်။</target></trans-unit>
+      <trans-unit id="ender.dotenv.quoted_value_invalid" xml:space="preserve"><source>Invalid quoted environment value on line {line}.</source><target>အဆိုပါ LINE {line} အဆိုပါ Invalid Cited Environmental Value ကို။</target></trans-unit>
+      <trans-unit id="ender.dotenv.read_failed" xml:space="preserve"><source>The environment file cannot be read.</source><target>ပစ္စည်းကိရိယာများကိုဖန်တီးနိုင်ပါတယ်.</target></trans-unit>
+      <trans-unit id="ender.dotenv.variable_name_invalid" xml:space="preserve"><source>An environment variable name is invalid.</source><target>အဆိုပါအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြား</target></trans-unit>
+      <trans-unit id="ender.dotenv.environment_name_invalid" xml:space="preserve"><source>The environment name is invalid.</source><target>အဆိုပါ Environmental Name ကို invalid ဖြစ်ပါသည်.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Эканоміка не можа быць выяўлена."
+ender.dotenv.assignment_invalid: "Узнагароджанне інваліднага ўзроўню на лініі {line}."
+ender.dotenv.quoted_value_invalid: "Невыпадковая ацаніная эканомічная вартасць на лініі {line}."
+ender.dotenv.read_failed: "Фільм не можа быць чытаны."
+ender.dotenv.variable_name_invalid: "Яго выкарыстоўваюць банкі для правядзення валютных аперацый."
+ender.dotenv.environment_name_invalid: "Назва ўнутранага жыцця невядома."

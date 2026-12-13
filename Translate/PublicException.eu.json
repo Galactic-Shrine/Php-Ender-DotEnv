@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Ezin izan da inguruneko fitxategia analizatu.",
+  "ender.dotenv.assignment_invalid": "{line} lineako ingurune-esleipen baliogabea.",
+  "ender.dotenv.quoted_value_invalid": "{line} lineako erreferentziazko balio baliogabea.",
+  "ender.dotenv.read_failed": "Ingurumen-fitxategia ezin da irakurri.",
+  "ender.dotenv.variable_name_invalid": "Ingurune-aldagaiaren izena ez da baliozkoa.",
+  "ender.dotenv.environment_name_invalid": "Ingurumenaren izena ez da baliozkoa."
+}

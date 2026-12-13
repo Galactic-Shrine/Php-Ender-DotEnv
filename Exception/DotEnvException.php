@@ -9,6 +9,9 @@
  */
 namespace GalacticShrine\Ender\DotEnv\Exception;
 
-final class DotEnvException extends \RuntimeException {
-    
+use GalacticShrine\Translation\Contracts\PublicException;
+use GalacticShrine\Translation\Contracts\TranslatableExceptionInterface;
+
+final class DotEnvException extends \RuntimeException implements TranslatableExceptionInterface {
+    use PublicException;
 }

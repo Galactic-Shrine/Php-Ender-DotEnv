@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Li nan dosye an environnèl pa ka parse.",
+  "ender.dotenv.assignment_invalid": "Enviryon invalid nan linyon {line}.",
+  "ender.dotenv.quoted_value_invalid": "Invalid ki te kouvri yon valè environnèl nan linj la {line}.",
+  "ender.dotenv.read_failed": "Pwodwi nan dosye an environnèl se pa lekti.",
+  "ender.dotenv.variable_name_invalid": "Yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn nan yon mòn.",
+  "ender.dotenv.environment_name_invalid": "Nòm nan enviryo se inilè."
+}

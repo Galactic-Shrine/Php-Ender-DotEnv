@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Sa' e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.dotenv.assignment_invalid": "Environmental definement on line {line}.",
+  "ender.dotenv.quoted_value_invalid": "Invalid quotated environmental value on line {line}.",
+  "ender.dotenv.read_failed": "D'environmental filet e non read.",
+  "ender.dotenv.variable_name_invalid": "Environmental variable is non-valid.",
+  "ender.dotenv.environment_name_invalid": "D'environmental is invalid."
+}

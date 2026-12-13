@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">File i mjedisit nuk mund të analizohet.</text>
+  <text key="ender.dotenv.assignment_invalid">Emër i pavlefshëm mjedisi në linjën {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Vlerë e pavlefshme mjedisore e cituar në rreshtin {line}.</text>
+  <text key="ender.dotenv.read_failed">File i mjedisit nuk mund të lexohet.</text>
+  <text key="ender.dotenv.variable_name_invalid">Emri i ndryshueshëm i mjedisit është i pavlefshëm.</text>
+  <text key="ender.dotenv.environment_name_invalid">Emri i mjedisit është i pavlefshëm.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</text>
+  <text key="ender.dotenv.assignment_invalid">ಸುತ್ತಮುತ್ತಲಿನ ಆಹಾರ ಸೇವೆಯನ್ನು {line} ರಿಂದ ವಿಸ್ತರಿಸಲಾಗಿದೆ.</text>
+  <text key="ender.dotenv.read_failed">ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</text>
+  <text key="ender.dotenv.variable_name_invalid">‘Environmental Variable Name’ ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಸಾರ್ವಜನಿಕವಾಗುತ್ತದೆ.</text>
+  <text key="ender.dotenv.environment_name_invalid">‘ಆಹಾರ’ ಎಂದಿನಂತೆ ‘ಆಹಾರ’ ಎಂದಿನಂತೆ ‘ಆಹಾರ’ ಎಂದಿನಂತೆ ಕಾಣುತ್ತದೆ.</text>
+</translations>

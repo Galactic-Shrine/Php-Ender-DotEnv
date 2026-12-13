@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">El archivu ambiental nun podía ser parsáu.</text>
+  <text key="ender.dotenv.assignment_invalid">Envaloráu mediu asignáu en llinia {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">El valor medioambiental qu&#x27;incluyía en llinia {line}.</text>
+  <text key="ender.dotenv.read_failed">El archivu ambiental nun se puede leer.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nome variable del mediu ye invalida.</text>
+  <text key="ender.dotenv.environment_name_invalid">El nome ambiental ye invalida.</text>
+</translations>

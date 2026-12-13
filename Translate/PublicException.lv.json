@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Neizdevās analizēt vides failu.",
+  "ender.dotenv.assignment_invalid": "Nederīgs vides piešķīrums līnijā {line}.",
+  "ender.dotenv.quoted_value_invalid": "Nederīga kotētā vides vērtība {line}. rindā.",
+  "ender.dotenv.read_failed": "Vides failu nevar nolasīt.",
+  "ender.dotenv.variable_name_invalid": "Vides mainīgā nosaukums nav derīgs.",
+  "ender.dotenv.environment_name_invalid": "Vides nosaukums nav derīgs."
+}

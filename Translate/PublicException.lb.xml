@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">De Umweltdatei kann net parséiert ginn.</text>
+  <text key="ender.dotenv.assignment_invalid">D&#x27;Invalid Umweltschutz an der Linie {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid Quotéiert Umweltwert op der Linie {line}.</text>
+  <text key="ender.dotenv.read_failed">De Environmental File kann net geléiert ginn.</text>
+  <text key="ender.dotenv.variable_name_invalid">Et ass eng Umweltvariabel Numm.</text>
+  <text key="ender.dotenv.environment_name_invalid">De Environmental Name ass invalid.</text>
+</translations>

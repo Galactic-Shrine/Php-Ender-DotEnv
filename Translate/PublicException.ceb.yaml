@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Ang environmental file mao ang wala sa parsed."
+ender.dotenv.assignment_invalid: "Ang Invalid environment assignment sa line {line}."
+ender.dotenv.quoted_value_invalid: "Ang Invalid citated environment value sa line {line}."
+ender.dotenv.read_failed: "Ang environmental file mao ang hindi mag-read."
+ender.dotenv.variable_name_invalid: "Ang usa ka variable nga ngalan mao ang invalid."
+ender.dotenv.environment_name_invalid: "Ang ngalan sa aplikasyon mao ang invalid."

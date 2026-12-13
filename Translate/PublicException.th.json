@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "ไม่สามารถวิเคราะห์แฟ้มสภาพแวดล้อมได้",
+  "ender.dotenv.assignment_invalid": "การมอบหมายสภาพแวดล้อมไม่ถูกต้องบนบรรทัด {line}",
+  "ender.dotenv.quoted_value_invalid": "ค่าสภาพแวดล้อมที่อ้างถึงไม่ถูกต้องบนบรรทัด {line}",
+  "ender.dotenv.read_failed": "ไม่สามารถอ่านแฟ้มสภาพแวดล้อมได้",
+  "ender.dotenv.variable_name_invalid": "ชื่อตัวแปรแวดล้อมไม่ถูกต้อง",
+  "ender.dotenv.environment_name_invalid": "ชื่อของสภาพแวดล้อมไม่ถูกต้อง"
+}

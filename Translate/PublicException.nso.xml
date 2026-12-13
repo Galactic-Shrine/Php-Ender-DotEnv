@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Moka ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.dotenv.read_failed">Moka le moka le moka le moka.</text>
+  <text key="ender.dotenv.variable_name_invalid">Moka ya motšolo ya motšolo ya motšolo ya motšolo ya motšolo ya motšolo ya motšolo.</text>
+  <text key="ender.dotenv.environment_name_invalid">Moka ya go ya go ya go ya go ya go.</text>
+</translations>

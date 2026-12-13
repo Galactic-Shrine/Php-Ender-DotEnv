@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Ngena ngemvume nge-environmental file.",
+  "ender.dotenv.assignment_invalid": "Umhlahlandlela lokushisa lokushisa lokushisa lokushisa {line}.",
+  "ender.dotenv.quoted_value_invalid": "Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela {line}.",
+  "ender.dotenv.read_failed": "Ngena ngemvume nge-environmental file.",
+  "ender.dotenv.variable_name_invalid": "I-Environmental Variable is isikhumba.",
+  "ender.dotenv.environment_name_invalid": "Imikhiqizo Letihlobene"
+}

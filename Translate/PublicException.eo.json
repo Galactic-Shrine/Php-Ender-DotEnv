@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "La medio dosiero ne povus esti analizita.",
+  "ender.dotenv.assignment_invalid": "Invalida mediotaskoj sur linio {line}.",
+  "ender.dotenv.quoted_value_invalid": "Invalid citis median valoron sur linio {line}.",
+  "ender.dotenv.read_failed": "La medio dosiero ne povas esti legita.",
+  "ender.dotenv.variable_name_invalid": "Reala varia nomo estas malvalida.",
+  "ender.dotenv.environment_name_invalid": "La nomo de la medio estas malvalida."
+}

@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Еколошкиот документ не може да се префрли."
+ender.dotenv.assignment_invalid: "Инвалидна еколошка асистенција на линијата {line}."
+ender.dotenv.quoted_value_invalid: "Неважечка цитирана еколошка вредност на линијата {line}."
+ender.dotenv.read_failed: "Еколошкиот документ не може да се прочита."
+ender.dotenv.variable_name_invalid: "Променливото име на животната средина е невалидно."
+ender.dotenv.environment_name_invalid: "Името на животната средина е невалидно."

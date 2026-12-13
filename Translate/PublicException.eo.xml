@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">La medio dosiero ne povus esti analizita.</text>
+  <text key="ender.dotenv.assignment_invalid">Invalida mediotaskoj sur linio {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid citis median valoron sur linio {line}.</text>
+  <text key="ender.dotenv.read_failed">La medio dosiero ne povas esti legita.</text>
+  <text key="ender.dotenv.variable_name_invalid">Reala varia nomo estas malvalida.</text>
+  <text key="ender.dotenv.environment_name_invalid">La nomo de la medio estas malvalida.</text>
+</translations>

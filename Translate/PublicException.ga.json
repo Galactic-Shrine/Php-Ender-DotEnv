@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Níorbh fhéidir an comhad comhshaoil a pharsáil.",
+  "ender.dotenv.assignment_invalid": "Sannadh comhshaoil luachmhar ar líne {line}.",
+  "ender.dotenv.quoted_value_invalid": "Luach timpeallachta luaite luachmhar ar líne {line}.",
+  "ender.dotenv.read_failed": "Ní féidir an comhad comhshaoil a léamh.",
+  "ender.dotenv.variable_name_invalid": "Tá ainm athróg timpeallachta neamhbhailí.",
+  "ender.dotenv.environment_name_invalid": "Tá an t-ainm comhshaoil neamhbhailí."
+}

@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Mühitin faylları parsed deyil."
+ender.dotenv.assignment_invalid: "{line} line mühitin təhlükəsizliyi."
+ender.dotenv.quoted_value_invalid: "Invalid xüsusiyyət dəyişdirdi {line}."
+ender.dotenv.read_failed: "Mühitin faylları oxuya bilməz."
+ender.dotenv.variable_name_invalid: "Bir texniki dəyişik adı qeyd edir."
+ender.dotenv.environment_name_invalid: "Mühitin adı qeyd edir."

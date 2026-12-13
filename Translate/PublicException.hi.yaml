@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "पर्यावरण फ़ाइल को पार नहीं किया जा सकता है।"
+ender.dotenv.assignment_invalid: "लाइन {line} पर अमान्य वातावरण असाइनमेंट।"
+ender.dotenv.quoted_value_invalid: "अमान्य उद्धृत पर्यावरण मूल्य पर लाइन {line}."
+ender.dotenv.read_failed: "पर्यावरण फ़ाइल को नहीं पढ़ा जा सकता है।"
+ender.dotenv.variable_name_invalid: "एक पर्यावरण परिवर्तनीय नाम अमान्य है।"
+ender.dotenv.environment_name_invalid: "पर्यावरण का नाम अमान्य है।"

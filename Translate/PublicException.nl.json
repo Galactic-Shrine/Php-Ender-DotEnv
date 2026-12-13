@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Het omgevingsbestand kon niet worden ontleed.",
+  "ender.dotenv.assignment_invalid": "Ongeldige omgevingstoewijzing op lijn {line}.",
+  "ender.dotenv.quoted_value_invalid": "Ongeldige geciteerde omgevingswaarde op regel {line}.",
+  "ender.dotenv.read_failed": "Het omgevingsbestand kan niet gelezen worden.",
+  "ender.dotenv.variable_name_invalid": "Een omgevingsvariabele naam is ongeldig.",
+  "ender.dotenv.environment_name_invalid": "De omgevingsnaam is ongeldig."
+}

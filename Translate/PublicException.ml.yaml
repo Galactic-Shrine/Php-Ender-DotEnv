@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "അവിടുത്തെ സംരക്ഷണ ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക്"
+ender.dotenv.assignment_invalid: "ലാഭപ്രവര് ത്തനം {line} ലാഭപ്രവര് ത്തനം"
+ender.dotenv.quoted_value_invalid: "ലാഭകരമായ ചികിത്സയിലുള്ള അളവ് {line} ആണ്."
+ender.dotenv.read_failed: "അവിടുത്തെ സംരക്ഷണ ഫയൽ വായിക്കാനാവില്ല."
+ender.dotenv.variable_name_invalid: "ഒരു മാർഗ്ഗത അർത്ഥം അർത്ഥമില്ല."
+ender.dotenv.environment_name_invalid: "അവിശ്വസനീയമായ അവിശ്വസനീയമായ അവിശ്വസനീയമായ അവിശ്വസനീയമായ"

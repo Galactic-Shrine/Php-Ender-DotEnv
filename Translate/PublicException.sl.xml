@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Okoljske datoteke ni bilo moč razčleniti.</text>
+  <text key="ender.dotenv.assignment_invalid">Neveljavna dodelitev za okolje na liniji {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Neveljavna citirana vrednost okolja na liniji {line}.</text>
+  <text key="ender.dotenv.read_failed">Okoljske datoteke ni moč prebrati.</text>
+  <text key="ender.dotenv.variable_name_invalid">Ime okoljske spremenljivke je neveljavno.</text>
+  <text key="ender.dotenv.environment_name_invalid">Ime okolja je neveljavno.</text>
+</translations>

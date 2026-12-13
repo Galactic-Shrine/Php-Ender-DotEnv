@@ -1,0 +1,5 @@
+ender.dotenv.split_failed: "Ymchwiliad ar gyfer y filiau yn cael eu parsedd."
+ender.dotenv.assignment_invalid: "Ymchwiliad yn cael ei wneud yn y llinion {line}."
+ender.dotenv.read_failed: "Mae'r ffeil ar gyfer y byd yn cael ei leedu."
+ender.dotenv.variable_name_invalid: "Mae'r nom amgylchedd amgylchedd yn cael ei ddefnyddio."
+ender.dotenv.environment_name_invalid: "Mae'r nom ar gyfer y byd yn defnyddiol."

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Ekološki arhiv ne bi mogao biti raspršen.</text>
+  <text key="ender.dotenv.assignment_invalid">Obavijest o invalidnom okruženju na liniji {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Nepravilna ocjena ekološke vrijednosti na liniji {line}.</text>
+  <text key="ender.dotenv.read_failed">Ekološki dokument se ne može pročitati.</text>
+  <text key="ender.dotenv.variable_name_invalid">Promjenjivo ime okoliša je nevažeće.</text>
+  <text key="ender.dotenv.environment_name_invalid">Ime okoliša je nevažeće.</text>
+</translations>

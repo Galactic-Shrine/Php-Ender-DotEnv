@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Die omgewingsbestand kan nie gepars word nie.</text>
+  <text key="ender.dotenv.assignment_invalid">Invalid omgewingsverdeling op die lijn {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid getiterde omgewingswaarde op die lijn {line}.</text>
+  <text key="ender.dotenv.read_failed">Die omgewingsbestand kan nie lees nie.</text>
+  <text key="ender.dotenv.variable_name_invalid">&#x27;N omgewingsvariabele naam is vals.</text>
+  <text key="ender.dotenv.environment_name_invalid">Die naam van die omgewing is ongeldig.</text>
+</translations>

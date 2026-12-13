@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">فایل محیط را نمی توان تجزیه کرد.</text>
+  <text key="ender.dotenv.assignment_invalid">ماموریت محیط زیست Invalid در خط {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid ارزش محیط زیست را در خط {line} نقل کرد.</text>
+  <text key="ender.dotenv.read_failed">فایل محیط را نمی توان خواند.</text>
+  <text key="ender.dotenv.variable_name_invalid">یک نام متغیر محیطی بی اعتبار است.</text>
+  <text key="ender.dotenv.environment_name_invalid">نام محیط زیست بی اعتبار است.</text>
+</translations>

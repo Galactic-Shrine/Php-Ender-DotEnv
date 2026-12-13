@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">A környezeti fájl nem oldható fel.</text>
+  <text key="ender.dotenv.assignment_invalid">Érvénytelen környezetvédelmi megbízás a {line}-es vonalon.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Érvénytelen környezeti érték a {line}-es vonalon.</text>
+  <text key="ender.dotenv.read_failed">A környezeti fájl nem olvasható.</text>
+  <text key="ender.dotenv.variable_name_invalid">A környezeti változó neve érvénytelen.</text>
+  <text key="ender.dotenv.environment_name_invalid">A környezet neve érvénytelen.</text>
+</translations>

@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Non se pode borrar o arquivo ambiental.",
+  "ender.dotenv.assignment_invalid": "Asignación ambiental non válida na liña {line}.",
+  "ender.dotenv.quoted_value_invalid": "Valor engadido do medio ambiente na liña {line}.",
+  "ender.dotenv.read_failed": "Non se pode ler o arquivo ambiental.",
+  "ender.dotenv.variable_name_invalid": "Un nome de variable ambiental non é válido.",
+  "ender.dotenv.environment_name_invalid": "O nome do medio ambiente é inválido."
+}

@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "את קובץ הסביבה לא ניתן לחלק."
+ender.dotenv.assignment_invalid: "השמה לא תקינה של משתנה סביבה בשורה {line}."
+ender.dotenv.quoted_value_invalid: "ערך של משתנה סביבה במירכאות אינו תקין בשורה {line}."
+ender.dotenv.read_failed: "לא ניתן לקרוא את קובץ הסביבה."
+ender.dotenv.variable_name_invalid: "שם משתנה לסביבה הוא לא חוקי."
+ender.dotenv.environment_name_invalid: "שם הסביבה הוא לא חוקי."

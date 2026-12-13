@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Екологиялық дағдарыс бар.",
+  "ender.dotenv.assignment_invalid": "ҚазАқпарат: Жүктеу қабырғасы {line}.",
+  "ender.dotenv.quoted_value_invalid": "Қаланың тұрақты тұрғындарының саны {line}.",
+  "ender.dotenv.read_failed": "Олардың екологиясы қарастырылған жоқ.",
+  "ender.dotenv.variable_name_invalid": "Өзі сүйікті әңгімелер мен әңгімелер мен әңгімелер мен әңгімелер.",
+  "ender.dotenv.environment_name_invalid": "Экологиялық қағидалар мен қағидалар мен қағидалар бар."
+}

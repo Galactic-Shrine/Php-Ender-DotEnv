@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">No s&#x27; ha pogut analitzar el fitxer d&#x27; entorn.</text>
+  <text key="ender.dotenv.assignment_invalid">Assignació d&#x27;entorn no vàlida a la línia {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valor d&#x27; entorn citat no vàlid a la línia {line}.</text>
+  <text key="ender.dotenv.read_failed">El fitxer d&#x27; entorn no es pot llegir.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nom de variable d&#x27; entorn no és vàlid.</text>
+  <text key="ender.dotenv.environment_name_invalid">El nom de l&#x27; entorn no és vàlid.</text>
+</translations>

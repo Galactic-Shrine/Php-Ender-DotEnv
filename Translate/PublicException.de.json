@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Die Umgebungsdatei konnte nicht analysiert werden.",
+  "ender.dotenv.assignment_invalid": "Ungültige Umgebungszuweisung auf der Linie {line}.",
+  "ender.dotenv.quoted_value_invalid": "Ungültiger zitierter Umweltwert in Zeile {line}.",
+  "ender.dotenv.read_failed": "Die Umgebungsdatei kann nicht gelesen werden.",
+  "ender.dotenv.variable_name_invalid": "Der Name einer Umgebungsvariable ist ungültig.",
+  "ender.dotenv.environment_name_invalid": "Der Umweltname ist ungültig."
+}

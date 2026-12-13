@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Impossible d’analyser le fichier d’environnement.</text>
+  <text key="ender.dotenv.assignment_invalid">Affectation d’environnement invalide à la ligne {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valeur d’environnement entre guillemets invalide à la ligne {line}.</text>
+  <text key="ender.dotenv.read_failed">Impossible de lire le fichier d’environnement.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nom de variable d’environnement est invalide.</text>
+  <text key="ender.dotenv.environment_name_invalid">Le nom de l’environnement est invalide.</text>
+</translations>

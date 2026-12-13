@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Faili ya mazingira haiwezi kutenganishwa."
+ender.dotenv.assignment_invalid: "Kazi ya mazingira katika mstari wa {line}."
+ender.dotenv.quoted_value_invalid: "Kwa mujibu wa utafiti huo, thamani ya mazingira katika mstari wa {line}."
+ender.dotenv.read_failed: "Faili ya mazingira haiwezi kusomwa."
+ender.dotenv.variable_name_invalid: "Jina la mazingira tofauti ni batili."
+ender.dotenv.environment_name_invalid: "Jina la mazingira ni batili."

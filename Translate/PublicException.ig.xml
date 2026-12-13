@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">The environmental file nwere ike ma ọ bụghị na-ekwu.</text>
+  <text key="ender.dotenv.assignment_invalid">Invalid environment assignment na line {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime {line}.</text>
+  <text key="ender.dotenv.read_failed">The environment file na-akpali na-akpali.</text>
+  <text key="ender.dotenv.variable_name_invalid">N&#x27;ihi ya, a n&#x27;ime dị iche iche nke n&#x27;ime dị iche iche nke n&#x27;ime dị iche iche nke n&#x27;ime dị iche iche.</text>
+  <text key="ender.dotenv.environment_name_invalid">The environment name bụ na-akụkụ.</text>
+</translations>

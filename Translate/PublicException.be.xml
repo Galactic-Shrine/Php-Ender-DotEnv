@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Эканоміка не можа быць выяўлена.</text>
+  <text key="ender.dotenv.assignment_invalid">Узнагароджанне інваліднага ўзроўню на лініі {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Невыпадковая ацаніная эканомічная вартасць на лініі {line}.</text>
+  <text key="ender.dotenv.read_failed">Фільм не можа быць чытаны.</text>
+  <text key="ender.dotenv.variable_name_invalid">Яго выкарыстоўваюць банкі для правядзення валютных аперацый.</text>
+  <text key="ender.dotenv.environment_name_invalid">Назва ўнутранага жыцця невядома.</text>
+</translations>

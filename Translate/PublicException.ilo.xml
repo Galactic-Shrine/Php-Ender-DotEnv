@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Ti maysa a file ket isu ket ti environmental file ket ti environmental file.</text>
+  <text key="ender.dotenv.assignment_invalid">Agtawenak iti agtawenak iti agtawenak iti agtawenak iti agtawenak iti {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Ti Invalid ket nagturo iti panagturo iti line {line}.</text>
+  <text key="ender.dotenv.read_failed">Ti maysa ket isu ket isu ti environmental file.</text>
+  <text key="ender.dotenv.variable_name_invalid">Ti maysa a maysa a maysa a maysa a maysa a maysa a maysa a maysa a maysa a maysa a pagarigan.</text>
+  <text key="ender.dotenv.environment_name_invalid">Agbiruk iti inaramid iti environmental name.</text>
+</translations>

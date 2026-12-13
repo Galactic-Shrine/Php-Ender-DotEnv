@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako, Mako.</text>
+  <text key="ender.dotenv.read_failed">Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako-Mako</text>
+  <text key="ender.dotenv.variable_name_invalid">Environmental variable is invalid. – Do-do-do-do-do-do-do-do-do-do-do-do-do-do.</text>
+  <text key="ender.dotenv.environment_name_invalid">Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi-Nomi</text>
+</translations>

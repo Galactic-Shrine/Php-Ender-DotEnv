@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "A környezeti fájl nem oldható fel."
+ender.dotenv.assignment_invalid: "Érvénytelen környezetvédelmi megbízás a {line}-es vonalon."
+ender.dotenv.quoted_value_invalid: "Érvénytelen környezeti érték a {line}-es vonalon."
+ender.dotenv.read_failed: "A környezeti fájl nem olvasható."
+ender.dotenv.variable_name_invalid: "A környezeti változó neve érvénytelen."
+ender.dotenv.environment_name_invalid: "A környezet neve érvénytelen."

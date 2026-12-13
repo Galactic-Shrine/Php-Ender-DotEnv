@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Ekološka dokumentacija nije mogla biti raspršena.",
+  "ender.dotenv.assignment_invalid": "Obveze za invalidno okruženje na liniji {line}.",
+  "ender.dotenv.quoted_value_invalid": "Nepravilna ocenjena ekološka vrijednost na liniji {line}.",
+  "ender.dotenv.read_failed": "Ekološki dokument se ne može pročitati.",
+  "ender.dotenv.variable_name_invalid": "Promjenjivo ime za životnu sredinu je nevažeće.",
+  "ender.dotenv.environment_name_invalid": "Ime okoline je nevažeće."
+}

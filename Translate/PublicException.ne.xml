@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">पर्यावरणीय दस्तावेजको अभाव छ ।</text>
+  <text key="ender.dotenv.assignment_invalid">अभावित पर्यावरण अनुदान लाइन {line} मा छ ।</text>
+  <text key="ender.dotenv.quoted_value_invalid">अयोग्य कटौती पर्यावरणीय मूल्य लाइन {line}.</text>
+  <text key="ender.dotenv.read_failed">पर्यावरणीय दस्तावेज लिनुहोस् ।</text>
+  <text key="ender.dotenv.variable_name_invalid">पर्यावरणीय नाम परिवर्तन हुन नसक्ने छ ।</text>
+  <text key="ender.dotenv.environment_name_invalid">पर्यावरणीय नाम अयोग्य छ ।</text>
+</translations>

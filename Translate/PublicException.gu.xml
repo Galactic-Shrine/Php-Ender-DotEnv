@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">environmental file નક્કી કરવામાં આવે છે.</text>
+  <text key="ender.dotenv.quoted_value_invalid">ઓનલાઇન {line}માં ઓનલાઇન ઓનલાઇન ઓનલાઇન ઓનલાઇન ઓનલાઇન ઓનલાઇન ઓનલાઇન ઓનલાઇન ઓનલાઇન</text>
+  <text key="ender.dotenv.read_failed">environmental file એસએમઆઈએફએફએફએફએફએફએફએફએફએફએફએફએફ</text>
+  <text key="ender.dotenv.variable_name_invalid">આ પ્રકારની વપરાશકર્તાઓ માટે આ પ્રકારની વપરાશકર્તાઓ માટે આ પ્રકારની વપરાશકર્તા છે.</text>
+  <text key="ender.dotenv.environment_name_invalid">આ રીતે, આ બ્રિટિશ ઓનલાઇન ઓનલાઇન ઓનલાઇન ઓનલાઇન છે.</text>
+</translations>

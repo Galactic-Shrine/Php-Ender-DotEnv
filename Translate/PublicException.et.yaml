@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Keskkonnafaili parsimine nurjus."
+ender.dotenv.assignment_invalid: "Vigane keskkonnaülesanne liinil {line}."
+ender.dotenv.quoted_value_invalid: "Vigane noteeritud keskkonnaväärtus liinil {line}."
+ender.dotenv.read_failed: "Keskkonnafaili ei saa lugeda."
+ender.dotenv.variable_name_invalid: "Keskkonnamuutuja nimi on vigane."
+ender.dotenv.environment_name_invalid: "Keskkonnanimi on vigane."

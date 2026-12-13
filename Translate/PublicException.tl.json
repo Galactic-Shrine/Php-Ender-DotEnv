@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Ang talaksang pangkapaligiran ay hindi maaaring i-parsed.",
+  "ender.dotenv.assignment_invalid": "Hindi tanggap na atas ng kapaligiran sa linya {line}.",
+  "ender.dotenv.quoted_value_invalid": "Hindi tanggap na siniping halaga ng kapaligiran sa linya {line}.",
+  "ender.dotenv.read_failed": "Ang talaksang pangkapaligiran ay hindi mabasa.",
+  "ender.dotenv.variable_name_invalid": "Ang isang kapaligiran na may iba't ibang pangalan ay walang bisa.",
+  "ender.dotenv.environment_name_invalid": "Walang bisa ang pangalan ng kapaligiran."
+}

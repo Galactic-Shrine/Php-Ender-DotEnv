@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Không thể phân tích tập tin môi trường.</text>
+  <text key="ender.dotenv.assignment_invalid">Nhiệm vụ môi trường không hợp lệ trên đường {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Giá trị môi trường trích dẫn không hợp lệ trên dòng {line}.</text>
+  <text key="ender.dotenv.read_failed">Không thể đọc tập tin môi trường.</text>
+  <text key="ender.dotenv.variable_name_invalid">Tên biến môi trường không hợp lệ.</text>
+  <text key="ender.dotenv.environment_name_invalid">Tên môi trường không hợp lệ.</text>
+</translations>

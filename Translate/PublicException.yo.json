@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Iṣakoso awọn iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso.",
+  "ender.dotenv.assignment_invalid": "Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso {line}.",
+  "ender.dotenv.quoted_value_invalid": "Invalid awọn iṣakoso awọn iṣakoso awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso {line}.",
+  "ender.dotenv.read_failed": "Iṣakoso iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso.",
+  "ender.dotenv.variable_name_invalid": "Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.",
+  "ender.dotenv.environment_name_invalid": "Iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso."
+}

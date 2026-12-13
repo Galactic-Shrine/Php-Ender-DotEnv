@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "De Umweltdatei kann net parséiert ginn."
+ender.dotenv.assignment_invalid: "D'Invalid Umweltschutz an der Linie {line}."
+ender.dotenv.quoted_value_invalid: "Invalid Quotéiert Umweltwert op der Linie {line}."
+ender.dotenv.read_failed: "De Environmental File kann net geléiert ginn."
+ender.dotenv.variable_name_invalid: "Et ass eng Umweltvariabel Numm."
+ender.dotenv.environment_name_invalid: "De Environmental Name ass invalid."

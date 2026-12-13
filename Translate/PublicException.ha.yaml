@@ -1,0 +1,5 @@
+ender.dotenv.split_failed: "The environment file zai iya sauke."
+ender.dotenv.assignment_invalid: "Invalid jirgin kasa ta line {line}"
+ender.dotenv.read_failed: "The environment file ne ka iya sa'an."
+ender.dotenv.variable_name_invalid: "Tsarin kayan kayan kayan kayan kayan kayan kayan kayan kayan kayan kayan kayan."
+ender.dotenv.environment_name_invalid: "Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin"

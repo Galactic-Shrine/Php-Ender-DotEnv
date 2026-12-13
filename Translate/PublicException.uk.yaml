@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Файл навколишнього середовища не може бути parsed."
+ender.dotenv.assignment_invalid: "Призначення недійсного середовища на лінії {line}."
+ender.dotenv.quoted_value_invalid: "Нормативно цитується значення середовища на лінії {line}."
+ender.dotenv.read_failed: "Файл навколишнього середовища не можна прочитати."
+ender.dotenv.variable_name_invalid: "Ім'я змінного середовища недійсна."
+ender.dotenv.environment_name_invalid: "Назва навколишнього середовища недійсна."

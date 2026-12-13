@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">የኃይል ማረጋገጫ ማረጋገጫ አይችልም.</text>
+  <text key="ender.dotenv.assignment_invalid">የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ {line}.</text>
+  <text key="ender.dotenv.read_failed">የኃይል ፋይል ማግኘት አይችልም.</text>
+  <text key="ender.dotenv.variable_name_invalid">የኃይል ሞዴል አንድ ምልክት አግኝቷል.</text>
+  <text key="ender.dotenv.environment_name_invalid">የኃይል አጠቃቀም አጠቃቀም አጠቃቀም.</text>
+</translations>

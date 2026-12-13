@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "पर्यावरणीय दस्तावेज सापडले जाऊ शकत नाही."
+ender.dotenv.assignment_invalid: "लाइन {line} मध्ये अयोग्य पर्यावरणीय आव्हान."
+ender.dotenv.quoted_value_invalid: "लाइन {line} मध्ये अयोग्य कथित पर्यावरणीय मूल्य आहे."
+ender.dotenv.read_failed: "पर्यावरण दस्तावेज वाचू शकत नाही."
+ender.dotenv.variable_name_invalid: "पर्यावरण परिवर्तनीय नाव अयोग्य आहे."
+ender.dotenv.environment_name_invalid: "पर्यावरणीय नाव अयोग्य आहे."

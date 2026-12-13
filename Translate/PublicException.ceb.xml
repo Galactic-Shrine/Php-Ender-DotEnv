@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Ang environmental file mao ang wala sa parsed.</text>
+  <text key="ender.dotenv.assignment_invalid">Ang Invalid environment assignment sa line {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Ang Invalid citated environment value sa line {line}.</text>
+  <text key="ender.dotenv.read_failed">Ang environmental file mao ang hindi mag-read.</text>
+  <text key="ender.dotenv.variable_name_invalid">Ang usa ka variable nga ngalan mao ang invalid.</text>
+  <text key="ender.dotenv.environment_name_invalid">Ang ngalan sa aplikasyon mao ang invalid.</text>
+</translations>

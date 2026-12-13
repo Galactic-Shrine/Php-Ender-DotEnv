@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Το αρχείο περιβάλλοντος δεν μπορεί να αναλυθεί."
+ender.dotenv.assignment_invalid: "Μη έγκυρη εργασία περιβάλλοντος στη γραμμή {line}."
+ender.dotenv.quoted_value_invalid: "Μη έγκυρη τιμή περιβάλλοντος στη γραμμή {line}."
+ender.dotenv.read_failed: "Το αρχείο περιβάλλοντος δεν μπορεί να διαβαστεί."
+ender.dotenv.variable_name_invalid: "Ένα όνομα μεταβλητής περιβάλλοντος είναι άκυρο."
+ender.dotenv.environment_name_invalid: "Το όνομα περιβάλλοντος δεν είναι έγκυρο."

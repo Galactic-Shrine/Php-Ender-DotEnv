@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Файл навколишнього середовища не може бути parsed.</text>
+  <text key="ender.dotenv.assignment_invalid">Призначення недійсного середовища на лінії {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Нормативно цитується значення середовища на лінії {line}.</text>
+  <text key="ender.dotenv.read_failed">Файл навколишнього середовища не можна прочитати.</text>
+  <text key="ender.dotenv.variable_name_invalid">Ім&#x27;я змінного середовища недійсна.</text>
+  <text key="ender.dotenv.environment_name_invalid">Назва навколишнього середовища недійсна.</text>
+</translations>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Ang talaksang pangkapaligiran ay hindi maaaring i-parsed.</text>
+  <text key="ender.dotenv.assignment_invalid">Hindi tanggap na atas ng kapaligiran sa linya {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Hindi tanggap na siniping halaga ng kapaligiran sa linya {line}.</text>
+  <text key="ender.dotenv.read_failed">Ang talaksang pangkapaligiran ay hindi mabasa.</text>
+  <text key="ender.dotenv.variable_name_invalid">Ang isang kapaligiran na may iba&#x27;t ibang pangalan ay walang bisa.</text>
+  <text key="ender.dotenv.environment_name_invalid">Walang bisa ang pangalan ng kapaligiran.</text>
+</translations>

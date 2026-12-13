@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Lo fil de l&#x27;entorn pòt pas èsser parsés.</text>
+  <text key="ender.dotenv.assignment_invalid">L&#x27;assignament de l&#x27;entorn invalida en linha {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valor de l&#x27;entorn quotat invalid en linha {line}.</text>
+  <text key="ender.dotenv.read_failed">Lo document de l&#x27;entorn es pas legit.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nom variable de l&#x27;entorn es invalid.</text>
+  <text key="ender.dotenv.environment_name_invalid">Lo nom de l&#x27;entorn es inexistent.</text>
+</translations>

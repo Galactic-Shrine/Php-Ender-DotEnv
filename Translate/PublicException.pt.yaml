@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "O ficheiro de ambiente não pôde ser analisado."
+ender.dotenv.assignment_invalid: "Atribuição de variável de ambiente inválida na linha {line}."
+ender.dotenv.quoted_value_invalid: "Valor entre aspas de uma variável de ambiente inválido na linha {line}."
+ender.dotenv.read_failed: "O arquivo de ambiente não pode ser lido."
+ender.dotenv.variable_name_invalid: "Um nome de variável de ambiente é inválido."
+ender.dotenv.environment_name_invalid: "O nome do ambiente é inválido."

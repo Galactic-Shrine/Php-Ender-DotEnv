@@ -32,7 +32,7 @@ final class DotEnv {
 
         if ($Lines === false) {
 
-            throw new DotEnvException('Failed to split dotenv file.');
+            throw DotEnvException::ForPublicMessage('ender.dotenv.split_failed', 'The environment file could not be parsed.', 'Failed to split dotenv file.');
         }
 
         foreach ($Lines as $Index => $Line) {
@@ -51,7 +51,7 @@ final class DotEnv {
 
             if (!preg_match('/\A([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)\z/sD', $Line, $Matches)) {
 
-                throw new DotEnvException('Invalid dotenv assignment at line ' . ($Index + 1));
+                throw DotEnvException::ForPublicMessage('ender.dotenv.assignment_invalid', 'Invalid environment assignment on line {line}.', 'Invalid dotenv assignment at line ' . ($Index + 1), parameters: ['line' => $Index + 1]);
             }
 
             $Name = $Matches[1];
@@ -89,7 +89,7 @@ final class DotEnv {
 
                 if (!$Closed || !preg_match('/\A\s*(?:#.*)?\z/sD', substr($Raw, $Pos))) {
 
-                    throw new DotEnvException('Invalid quoted value at line ' . ($Index + 1));
+                    throw DotEnvException::ForPublicMessage('ender.dotenv.quoted_value_invalid', 'Invalid quoted environment value on line {line}.', 'Invalid quoted value at line ' . ($Index + 1), parameters: ['line' => $Index + 1]);
                 }
 
                 if ($Quote === '"') {
@@ -117,14 +117,14 @@ final class DotEnv {
 
             if (!is_file($Path) || !is_readable($Path)) {
 
-                throw new DotEnvException('Cannot read dotenv file: ' . $Path);
+                throw DotEnvException::ForPublicMessage('ender.dotenv.read_failed', 'The environment file cannot be read.', 'Cannot read dotenv file: ' . $Path);
             }
 
             $Content = file_get_contents($Path);
 
             if ($Content === false) {
 
-                throw new DotEnvException('Cannot read dotenv file: ' . $Path);
+                throw DotEnvException::ForPublicMessage('ender.dotenv.read_failed', 'The environment file cannot be read.', 'Cannot read dotenv file: ' . $Path);
             }
 
             $Parsed = $this->Parse($Content, [...$this->Environment(), ...$Loaded]);
@@ -147,7 +147,7 @@ final class DotEnv {
 
         if (!preg_match('/\A[A-Za-z_][A-Za-z0-9_]*\z/D', $EnvironmentName)) {
 
-            throw new DotEnvException('Invalid environment variable name.');
+            throw DotEnvException::ForPublicMessage('ender.dotenv.variable_name_invalid', 'An environment variable name is invalid.', 'Invalid environment variable name.');
         }
 
         $Root = rtrim($Root, '/\\');
@@ -162,7 +162,7 @@ final class DotEnv {
 
             if ($Text === false) {
 
-                throw new DotEnvException('Cannot read dotenv file: ' . $Base);
+                throw DotEnvException::ForPublicMessage('ender.dotenv.read_failed', 'The environment file cannot be read.', 'Cannot read dotenv file: ' . $Base);
             }
 
             $Values = $this->Parse($Text, $Original);
@@ -171,7 +171,7 @@ final class DotEnv {
         $Env = $Original[$EnvironmentName] ?? $Values[$EnvironmentName] ?? $DefaultEnv;
         if (!preg_match('/\A[a-zA-Z0-9_-]+\z/D', $Env)) {
 
-            throw new DotEnvException('Invalid environment name.');
+            throw DotEnvException::ForPublicMessage('ender.dotenv.environment_name_invalid', 'The environment name is invalid.', 'Invalid environment name.');
         }
 
         $OptionalFiles = [
@@ -191,7 +191,7 @@ final class DotEnv {
 
             if ($Text === false) {
 
-                throw new DotEnvException('Cannot read dotenv file: ' . $File);
+                throw DotEnvException::ForPublicMessage('ender.dotenv.read_failed', 'The environment file cannot be read.', 'Cannot read dotenv file: ' . $File);
             }
 
             $Values = array_replace($Values, $this->Parse($Text, [...$Original, ...$Values]));

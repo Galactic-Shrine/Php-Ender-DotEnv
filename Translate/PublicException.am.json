@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "የኃይል ማረጋገጫ ማረጋገጫ አይችልም.",
+  "ender.dotenv.assignment_invalid": "የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ {line}.",
+  "ender.dotenv.quoted_value_invalid": "የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ {line}.",
+  "ender.dotenv.read_failed": "የኃይል ፋይል ማግኘት አይችልም.",
+  "ender.dotenv.variable_name_invalid": "የኃይል ሞዴል አንድ ምልክት አግኝቷል.",
+  "ender.dotenv.environment_name_invalid": "የኃይል አጠቃቀም አጠቃቀም አጠቃቀም."
+}

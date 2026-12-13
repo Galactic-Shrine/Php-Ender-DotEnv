@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Berkas lingkungan tidak dapat diurai.</text>
+  <text key="ender.dotenv.assignment_invalid">Penugasan lingkungan tidak valid pada baris {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Nilai lingkungan tidak valid pada baris {line}.</text>
+  <text key="ender.dotenv.read_failed">Berkas lingkungan tidak dapat dibaca.</text>
+  <text key="ender.dotenv.variable_name_invalid">Nama variabel lingkungan tidak valid.</text>
+  <text key="ender.dotenv.environment_name_invalid">Nama lingkungan tidak valid.</text>
+</translations>

@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Miljöfilen kunde inte parsed."
+ender.dotenv.assignment_invalid: "Ogiltig miljöuppdrag på linje {line}."
+ender.dotenv.quoted_value_invalid: "Ogiltigt citerat miljövärde på linje {line}."
+ender.dotenv.read_failed: "Miljöfilen kan inte läsas."
+ender.dotenv.variable_name_invalid: "Ett miljövariabelt namn är ogiltigt."
+ender.dotenv.environment_name_invalid: "Miljönamnet är ogiltigt."

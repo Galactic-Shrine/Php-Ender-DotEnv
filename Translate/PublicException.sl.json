@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Okoljske datoteke ni bilo moč razčleniti.",
+  "ender.dotenv.assignment_invalid": "Neveljavna dodelitev za okolje na liniji {line}.",
+  "ender.dotenv.quoted_value_invalid": "Neveljavna citirana vrednost okolja na liniji {line}.",
+  "ender.dotenv.read_failed": "Okoljske datoteke ni moč prebrati.",
+  "ender.dotenv.variable_name_invalid": "Ime okoljske spremenljivke je neveljavno.",
+  "ender.dotenv.environment_name_invalid": "Ime okolja je neveljavno."
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Súbor o životnom prostredí nemohol byť spracovaný.</text>
+  <text key="ender.dotenv.assignment_invalid">Neplatné pridelenie prostredia na linke {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Neplatná uvedená hodnota prostredia na linke {line}.</text>
+  <text key="ender.dotenv.read_failed">Súbor prostredia nie je možné prečítať.</text>
+  <text key="ender.dotenv.variable_name_invalid">Názov premennej prostredia je neplatný.</text>
+  <text key="ender.dotenv.environment_name_invalid">Názov prostredia je neplatný.</text>
+</translations>

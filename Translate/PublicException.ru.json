@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Файл окружения нельзя было разобрать.",
+  "ender.dotenv.assignment_invalid": "Недействительное задание среды на линии {line}.",
+  "ender.dotenv.quoted_value_invalid": "Недействительное цитируемое значение окружающей среды на линии {line}.",
+  "ender.dotenv.read_failed": "Файл окружения не может быть прочитан.",
+  "ender.dotenv.variable_name_invalid": "Имя переменной среды является недействительным.",
+  "ender.dotenv.environment_name_invalid": "Название окружающей среды недействительно."
+}

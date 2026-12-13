@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "تعذّر تحليل ملف البيئة.",
+  "ender.dotenv.assignment_invalid": "إسناد غير صالح لمتغير بيئة في السطر {line}.",
+  "ender.dotenv.quoted_value_invalid": "قيمة بيئة غير صالحة بين علامتي اقتباس في السطر {line}.",
+  "ender.dotenv.read_failed": "تعذّرت قراءة ملف البيئة.",
+  "ender.dotenv.variable_name_invalid": "اسم متغير للبيئة باطل",
+  "ender.dotenv.environment_name_invalid": "اسم البيئة باطل"
+}

@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Çevre dosyası parsed olamazdı."
+ender.dotenv.assignment_invalid: "{line}. satırda geçersiz ortam değişkeni ataması."
+ender.dotenv.quoted_value_invalid: "{line}. satırda tırnak içindeki ortam değişkeni değeri geçersiz."
+ender.dotenv.read_failed: "Çevre dosyası okunamaz."
+ender.dotenv.variable_name_invalid: "Bir çevre değişkeni adı geçersizdir."
+ender.dotenv.environment_name_invalid: "Çevre adı geçersizdir."

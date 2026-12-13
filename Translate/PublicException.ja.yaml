@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "環境ファイルは解析できません。"
+ender.dotenv.assignment_invalid: "{line} 行目の環境変数の代入が無効です。"
+ender.dotenv.quoted_value_invalid: "{line} 行目の引用符で囲まれた環境変数の値が無効です。"
+ender.dotenv.read_failed: "環境ファイルは読み込めません。"
+ender.dotenv.variable_name_invalid: "環境変数名は無効です。"
+ender.dotenv.environment_name_invalid: "環境名は無効です。"

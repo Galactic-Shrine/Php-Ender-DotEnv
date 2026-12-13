@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Neizdevās analizēt vides failu.</text>
+  <text key="ender.dotenv.assignment_invalid">Nederīgs vides piešķīrums līnijā {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Nederīga kotētā vides vērtība {line}. rindā.</text>
+  <text key="ender.dotenv.read_failed">Vides failu nevar nolasīt.</text>
+  <text key="ender.dotenv.variable_name_invalid">Vides mainīgā nosaukums nav derīgs.</text>
+  <text key="ender.dotenv.environment_name_invalid">Vides nosaukums nav derīgs.</text>
+</translations>

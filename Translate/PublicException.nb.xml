@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Miljøfilen kunne ikke tolkes.</text>
+  <text key="ender.dotenv.assignment_invalid">Ugyldig miljøtildeling på linje {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Ugyldig sitert miljøverdi på linje {line}.</text>
+  <text key="ender.dotenv.read_failed">Miljøfilen kan ikke leses.</text>
+  <text key="ender.dotenv.variable_name_invalid">Et miljøvariabelt navn er ugyldig.</text>
+  <text key="ender.dotenv.environment_name_invalid">Miljønavnet er ugyldig.</text>
+</translations>

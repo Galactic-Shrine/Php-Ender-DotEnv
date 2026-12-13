@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "The environmental file nwere ike ma ọ bụghị na-ekwu.",
+  "ender.dotenv.assignment_invalid": "Invalid environment assignment na line {line}.",
+  "ender.dotenv.quoted_value_invalid": "Invalid n'ime n'ime n'ime n'ime n'ime n'ime n'ime {line}.",
+  "ender.dotenv.read_failed": "The environment file na-akpali na-akpali.",
+  "ender.dotenv.variable_name_invalid": "N'ihi ya, a n'ime dị iche iche nke n'ime dị iche iche nke n'ime dị iche iche nke n'ime dị iche iche.",
+  "ender.dotenv.environment_name_invalid": "The environment name bụ na-akụkụ."
+}

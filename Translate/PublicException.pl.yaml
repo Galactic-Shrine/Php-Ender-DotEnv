@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "Plik środowiskowy nie mógł być przesłuchany."
+ender.dotenv.assignment_invalid: "Nieprawidłowe przypisanie środowiska na linii {line}."
+ender.dotenv.quoted_value_invalid: "Nieprawidłowa wartość środowiska notowanego na linii {line}."
+ender.dotenv.read_failed: "Plik środowiskowy nie może być odczytywany."
+ender.dotenv.variable_name_invalid: "Nazwa zmiennej środowiskowej jest nieprawidłowa."
+ender.dotenv.environment_name_invalid: "Nazwa środowiska jest niepoprawna."

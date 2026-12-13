@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">ਸਮੱਗਰੀ ਫੇਸਬੁੱਕ ਨੂੰ ਪਸੰਦ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.dotenv.assignment_invalid">ਇਲੈਕਟ੍ਰਿਕ ਵਾਤਾਵਰਣ ਪ੍ਰਬੰਧਨ ਲਾਈਨ {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Invalid citated environment value on line {line}. ਨੈੱਟਵਰਕ ਨੈੱਟਵਰਕ ਨਕਸ਼ਾ</text>
+  <text key="ender.dotenv.read_failed">पर्यावरण ਫੇਸਬੁੱਕ ਨੂੰ ਕਲਾ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.dotenv.variable_name_invalid">ਇੱਕ ਵਾਤਾਵਰਣ ਦਾ ਨਵੀਨਤਾ ਦਾ ਨਵੀਨਤਾ ਹੈ.</text>
+  <text key="ender.dotenv.environment_name_invalid">ਸੰਸਾਰ ਦੇ ਨੰਬਰ ਨਹੀ ਹੈ.</text>
+</translations>

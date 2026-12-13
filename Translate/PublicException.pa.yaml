@@ -1,0 +1,6 @@
+ender.dotenv.split_failed: "ਸਮੱਗਰੀ ਫੇਸਬੁੱਕ ਨੂੰ ਪਸੰਦ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ."
+ender.dotenv.assignment_invalid: "ਇਲੈਕਟ੍ਰਿਕ ਵਾਤਾਵਰਣ ਪ੍ਰਬੰਧਨ ਲਾਈਨ {line}."
+ender.dotenv.quoted_value_invalid: "Invalid citated environment value on line {line}. ਨੈੱਟਵਰਕ ਨੈੱਟਵਰਕ ਨਕਸ਼ਾ"
+ender.dotenv.read_failed: "पर्यावरण ਫੇਸਬੁੱਕ ਨੂੰ ਕਲਾ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ."
+ender.dotenv.variable_name_invalid: "ਇੱਕ ਵਾਤਾਵਰਣ ਦਾ ਨਵੀਨਤਾ ਦਾ ਨਵੀਨਤਾ ਹੈ."
+ender.dotenv.environment_name_invalid: "ਸੰਸਾਰ ਦੇ ਨੰਬਰ ਨਹੀ ਹੈ."

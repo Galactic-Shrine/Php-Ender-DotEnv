@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">את קובץ הסביבה לא ניתן לחלק.</text>
+  <text key="ender.dotenv.assignment_invalid">השמה לא תקינה של משתנה סביבה בשורה {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">ערך של משתנה סביבה במירכאות אינו תקין בשורה {line}.</text>
+  <text key="ender.dotenv.read_failed">לא ניתן לקרוא את קובץ הסביבה.</text>
+  <text key="ender.dotenv.variable_name_invalid">שם משתנה לסביבה הוא לא חוקי.</text>
+  <text key="ender.dotenv.environment_name_invalid">שם הסביבה הוא לא חוקי.</text>
+</translations>

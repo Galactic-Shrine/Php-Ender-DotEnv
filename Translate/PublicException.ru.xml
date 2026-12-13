@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Файл окружения нельзя было разобрать.</text>
+  <text key="ender.dotenv.assignment_invalid">Недействительное задание среды на линии {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Недействительное цитируемое значение окружающей среды на линии {line}.</text>
+  <text key="ender.dotenv.read_failed">Файл окружения не может быть прочитан.</text>
+  <text key="ender.dotenv.variable_name_invalid">Имя переменной среды является недействительным.</text>
+  <text key="ender.dotenv.environment_name_invalid">Название окружающей среды недействительно.</text>
+</translations>

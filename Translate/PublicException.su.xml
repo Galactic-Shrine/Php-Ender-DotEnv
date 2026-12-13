@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Laporan lingkungan teu bisa diparsés.</text>
+  <text key="ender.dotenv.assignment_invalid">Ngeunaan anu dimaksud nyaéta: {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Nilai lingkungan anu dilakukeun dina garis {line}.</text>
+  <text key="ender.dotenv.read_failed">Laporan lingkungan teu bisa dibaca.</text>
+  <text key="ender.dotenv.variable_name_invalid">Nombor variable lingkungan anu sahingga.</text>
+  <text key="ender.dotenv.environment_name_invalid">Nombongan lingkungan ieu teu sah.</text>
+</translations>

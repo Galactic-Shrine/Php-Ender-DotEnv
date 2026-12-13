@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Het omgevingsbestand kon niet worden ontleed.</text>
+  <text key="ender.dotenv.assignment_invalid">Ongeldige omgevingstoewijzing op lijn {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Ongeldige geciteerde omgevingswaarde op regel {line}.</text>
+  <text key="ender.dotenv.read_failed">Het omgevingsbestand kan niet gelezen worden.</text>
+  <text key="ender.dotenv.variable_name_invalid">Een omgevingsvariabele naam is ongeldig.</text>
+  <text key="ender.dotenv.environment_name_invalid">De omgevingsnaam is ongeldig.</text>
+</translations>

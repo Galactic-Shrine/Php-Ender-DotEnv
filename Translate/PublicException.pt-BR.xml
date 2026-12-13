@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">O arquivo do ambiente não pode ser analisado.</text>
+  <text key="ender.dotenv.assignment_invalid">Tarefa de ambiente inválida na linha {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valor de ambiente citado inválido na linha {line}.</text>
+  <text key="ender.dotenv.read_failed">O arquivo do ambiente não pode ser lido.</text>
+  <text key="ender.dotenv.variable_name_invalid">Um nome de variável de ambiente é inválido.</text>
+  <text key="ender.dotenv.environment_name_invalid">O nome do ambiente é inválido.</text>
+</translations>

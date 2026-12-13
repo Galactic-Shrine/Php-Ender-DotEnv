@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Il file dell&#x27;ambiente non poteva essere analizzato.</text>
+  <text key="ender.dotenv.assignment_invalid">Assegnazione di una variabile d’ambiente non valida alla riga {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Valore tra virgolette di una variabile d’ambiente non valido alla riga {line}.</text>
+  <text key="ender.dotenv.read_failed">Il file dell&#x27;ambiente non può essere letto.</text>
+  <text key="ender.dotenv.variable_name_invalid">Un nome variabile dell&#x27;ambiente non è valido.</text>
+  <text key="ender.dotenv.environment_name_invalid">Il nome dell&#x27;ambiente non è valido.</text>
+</translations>

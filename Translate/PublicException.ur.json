@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "فائل کا ماحول بے روزگار نہیں کیا جا سکا۔",
+  "ender.dotenv.assignment_invalid": "معذور ماحول کی ترتیب لائن {line} پر ہے۔",
+  "ender.dotenv.quoted_value_invalid": "خط {line} پر معیاری معیاری معیاری معیاری معیاری معیاری معیار۔",
+  "ender.dotenv.read_failed": "ماحول فائل نہیں پڑھا جا سکتا۔",
+  "ender.dotenv.variable_name_invalid": "ایک ماحولیاتی تبدیلی نام ناجائز ہے ۔",
+  "ender.dotenv.environment_name_invalid": "ماحول نامناسب ہے۔"
+}

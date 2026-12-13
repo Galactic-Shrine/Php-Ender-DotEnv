@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">Faili ya mazingira haiwezi kutenganishwa.</text>
+  <text key="ender.dotenv.assignment_invalid">Kazi ya mazingira katika mstari wa {line}.</text>
+  <text key="ender.dotenv.quoted_value_invalid">Kwa mujibu wa utafiti huo, thamani ya mazingira katika mstari wa {line}.</text>
+  <text key="ender.dotenv.read_failed">Faili ya mazingira haiwezi kusomwa.</text>
+  <text key="ender.dotenv.variable_name_invalid">Jina la mazingira tofauti ni batili.</text>
+  <text key="ender.dotenv.environment_name_invalid">Jina la mazingira ni batili.</text>
+</translations>

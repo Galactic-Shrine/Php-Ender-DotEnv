@@ -1,0 +1,7 @@
+{
+  "ender.dotenv.split_failed": "အဆိုပါ Environmental File ကို ပေးသွင်းနိုင်မဟုတ်။",
+  "ender.dotenv.quoted_value_invalid": "အဆိုပါ LINE {line} အဆိုပါ Invalid Cited Environmental Value ကို။",
+  "ender.dotenv.read_failed": "ပစ္စည်းကိရိယာများကိုဖန်တီးနိုင်ပါတယ်.",
+  "ender.dotenv.variable_name_invalid": "အဆိုပါအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြား",
+  "ender.dotenv.environment_name_invalid": "အဆိုပါ Environmental Name ကို invalid ဖြစ်ပါသည်."
+}

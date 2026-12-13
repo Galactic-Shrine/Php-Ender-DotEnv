@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Ympäristötiedostoa ei voitu jäsentää.",
+  "ender.dotenv.assignment_invalid": "Virheellinen ympäristöjako linjalla {line}.",
+  "ender.dotenv.quoted_value_invalid": "Virheellinen noteerattu ympäristöarvo rivillä {line}.",
+  "ender.dotenv.read_failed": "Ympäristötiedostoa ei voi lukea.",
+  "ender.dotenv.variable_name_invalid": "Ympäristömuuttujan nimi on virheellinen.",
+  "ender.dotenv.environment_name_invalid": "Ympäristön nimi on virheellinen."
+}

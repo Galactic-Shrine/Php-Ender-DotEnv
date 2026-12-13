@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.dotenv.split_failed">පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික</text>
+  <text key="ender.dotenv.assignment_invalid">අසාධාරණ අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන් {line}</text>
+  <text key="ender.dotenv.quoted_value_invalid">අසාර්ථක ස්වභාවික අගය ලැයිස්තුව {line}.</text>
+  <text key="ender.dotenv.read_failed">පරිසරය දත්ත කියවන්න බැහැ.</text>
+  <text key="ender.dotenv.variable_name_invalid">මෘදුකාංග වෙනස්ම නම අසාර්ථකයි.</text>
+  <text key="ender.dotenv.environment_name_invalid">මෘදුකාංග නම අසාර්ථකයි.</text>
+</translations>

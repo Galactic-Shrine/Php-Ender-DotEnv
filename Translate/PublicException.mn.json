@@ -1,0 +1,8 @@
+{
+  "ender.dotenv.split_failed": "Экологийн файл нь харах болно.",
+  "ender.dotenv.assignment_invalid": "Хязгааргүй загварын орчим {line} дээр.",
+  "ender.dotenv.quoted_value_invalid": "Хязгаарлагдмал загвар үнэ {line} дээр.",
+  "ender.dotenv.read_failed": "Эдүүлбэр файлууд ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч.",
+  "ender.dotenv.variable_name_invalid": "Эдүүлбэр нь өөрчилжгүй нэр нь хялбар юм.",
+  "ender.dotenv.environment_name_invalid": "Эдүүлбэр нь нэртэй юм."
+}

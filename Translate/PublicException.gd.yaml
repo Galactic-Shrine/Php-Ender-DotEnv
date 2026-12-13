@@ -1,0 +1,5 @@
+ender.dotenv.split_failed: "Tha an environmental file a tha iad fìor."
+ender.dotenv.assignment_invalid: "Tha an tòrr a tha an tòrr a tha an tòrr {line}."
+ender.dotenv.read_failed: "Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè."
+ender.dotenv.variable_name_invalid: "Tha an air air air air air air air air air."
+ender.dotenv.environment_name_invalid: "Dùn Dè an Dùn Dè an Dùn Dè."
